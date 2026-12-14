@@ -2,13 +2,12 @@
 
 A PHP and MySQL CRUD web application for managing community (Purok) events and tracking their allocated budgets and actual expenses. Built as a Final Project.
 
-- **Subject / Course:** [Subject name and code]
-- **Section:** [Section]
-- **Instructor:** [Instructor name]
+- **Subject / Course:** Web System And Technologies IT110  / BSIT 2
+- **Section:** IPLS2
+- **Instructor:** Mario B. Caday
 - **Members:**
-  - [Member 1]
-  - [Member 2]
-  - [Member 3]
+  - John Steven M. Almonte
+  - Jude Ezekiel A. Oyan
 
 ---
 
@@ -193,4 +192,4 @@ purok-events-tracker/
 
 ## Credits
 
-Developed by [Group name / Members] for [Subject], [School], [Year].
+Developed by Team Purok for  Web System And Technologies IT110, CSUCC, 2026.
