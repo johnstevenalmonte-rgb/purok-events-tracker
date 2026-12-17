@@ -192,4 +192,4 @@ purok-events-tracker/
 
 ## Credits
 
-Developed by Team Purok for  Web System And Technologies IT110, CSUCC, 2026.
+Developed by John Steven M. Almonte/Jude Ezekiel A. Oyan for  Web System And Technologies IT110, CSUCC, 2026.
